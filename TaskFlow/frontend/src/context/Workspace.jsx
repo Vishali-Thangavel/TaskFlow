@@ -1,0 +1,3 @@
+import {createContext,useContext,useState,useEffect} from 'react';
+const Context=createContext();export const useWorkspace=()=>useContext(Context);
+export function Workspace({children}){const [version,setVersion]=useState(0),[notice,setNotice]=useState(null);useEffect(()=>{if(!notice)return;const timer=setTimeout(()=>setNotice(null),5000);return()=>clearTimeout(timer);},[notice]);return <Context.Provider value={{version,refresh:()=>setVersion(v=>v+1),notify:(text,error=false)=>setNotice({text,error})}}>{children}{notice&&<div role="status" className={'toast '+(notice.error?'error':'')}>{notice.text}<button aria-label="Dismiss notification" onClick={()=>setNotice(null)}>×</button></div>}</Context.Provider>;}

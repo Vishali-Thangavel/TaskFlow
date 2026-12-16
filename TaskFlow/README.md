@@ -169,3 +169,20 @@ Add your name, GitHub profile and contact details before submission.
 
 ## Interview preparation
 See INTERVIEW.md for implementation questions and answers.
+## Application Screenshots
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### All Tasks
+![All Tasks](screenshots/all-tasks.png)
+
+### Add Task
+![Add Task](screenshots/add-task.png)
+
+### Edit Task
+![Edit Task](screenshots/edit-task.png)
+
+### About
+![About](screenshots/task-About.png)
+
